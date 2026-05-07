@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BCCI Official Website</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(to right,#001f4d,#003c8f,#0059b3);
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    background:rgba(0,0,128,0.9);
+    padding:25px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+header h1{
+    font-size:45px;
+    letter-spacing:2px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* NAVBAR */
+
+nav{
+    background:#111;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* SECTION */
+
+section{
+    padding:60px 20px;
+}
+
+/* CONTAINER */
+
+.bcci-container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    background:rgba(255,255,255,0.1);
+    border-radius:25px;
+    padding:40px;
+    backdrop-filter:blur(8px);
+    box-shadow:0 8px 25px rgba(0,0,0,0.6);
+    text-align:center;
+}
+
+/* TITLES */
+
+.bcci-container h2{
+    font-size:40px;
+    margin-bottom:20px;
+    color:yellow;
+}
+
+/* TEXT */
+
+.bcci-container p{
+    font-size:20px;
+    line-height:35px;
+    margin-bottom:35px;
+}
+
+/* IMAGE */
+
+.bcci-image{
+    width:50px;
+    max-width:50%;
+    border-radius:20px;
+    border:5px solid white;
+    margin-bottom:30px;
+    transition:0.5s;
+}
+
+.bcci-image:hover{
+    transform:scale(1.05);
+}
+
+/* CARDS */
+
+.info-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.card{
+    width:260px;
+    background:rgba(255,255,255,0.15);
+    padding:25px;
+    border-radius:20px;
+    transition:0.5s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.5);
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.03);
+    background:rgba(255,255,255,0.25);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:yellow;
+    font-size:24px;
+}
+
+.card p{
+    font-size:18px;
+    line-height:28px;
+}
+
+/* HIDE SECTIONS */
+
+#tournaments,
+#details,
+#trophys{
+    display:none;
+}
+
+/* FOOTER */
+
+footer{
+    background:rgba(0,0,128,0.9);
+    text-align:center;
+    padding:18px;
+    font-size:18px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:32px;
+    }
+
+    nav a{
+        display:inline-block;
+        margin:8px;
+        font-size:15px;
+    }
+
+    .bcci-container{
+        padding:25px;
+    }
+
+    .bcci-container h2{
+        font-size:30px;
+    }
+
+    .bcci-container p{
+        font-size:17px;
+        line-height:30px;
+    }
+
+    .card{
+        width:100%;
+    }
+
+    .bcci-image{
+        width:50px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>BCCI 🏏</h1>
+    <p>Board of Control for Cricket in India</p>
+</header>
+
+<nav>
+    <a onclick="showBCCI()">BCCI</a>
+    <a onclick="showTournament()">BCCI Tournament</a>
+    <a onclick="showDetails()">TR Detail</a>
+    <a onclick="showTrophys()">Trophys</a>
+</nav>
+
+<!-- BCCI SECTION -->
+
+<section id="bcci">
+
+    <div class="bcci-container">
+
+        <img src="https://assets.thehansindia.com/h-upload/2021/02/26/1033872-bcci.jpg">
+
+        <h2>About BCCI 🏏</h2>
+
+        <p>
+            The Board of Control for Cricket in India (BCCI) is the national governing body for cricket in India.
+            It was established in 1928 and is headquartered in Mumbai.
+            BCCI manages Indian cricket teams, IPL, domestic cricket tournaments,
+            and international cricket events in India.
+        </p>
+
+        <div class="info-box">
+
+            <div class="card">
+                <h3>📅 Founded</h3>
+                <p>1928</p>
+            </div>
+
+            <div class="card">
+                <h3>🏟 Headquarters</h3>
+                <p>Mumbai, India</p>
+            </div>
+
+            <div class="card">
+                <h3>👥 Teams</h3>
+                <p>Men's, Women's & U-19 Teams</p>
+            </div>
+
+            <div class="card">
+                <h3>🏆 Main League</h3>
+                <p>Indian Premier League</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TOURNAMENT SECTION -->
+
+<section id="tournaments">
+
+    <div class="bcci-container">
+
+        <h2>BCCI Tournaments 🏆</h2>
+
+        <p>
+            BCCI organizes many famous cricket tournaments in India.
+        </p>
+
+        <div class="info-box">
+
+            <div class="card">
+                <h3>🏏 IPL</h3>
+                <p>Indian Premier League</p>
+            </div>
+
+            <div class="card">
+                <h3>🥇 Ranji Trophy</h3>
+                <p>Domestic Cricket Tournament</p>
+            </div>
+
+            <div class="card">
+                <h3>⚡ Syed Mushtaq Ali Trophy</h3>
+                <p>T20 Championship</p>
+            </div>
+
+            <div class="card">
+                <h3>🏆 Vijay Hazare Trophy</h3>
+                <p>One Day Tournament</p>
+            </div>
+
+            <div class="card">
+                <h3>🌟 Duleep Trophy</h3>
+                <p>First-Class Cricket Competition</p>
+            </div>
+
+            <div class="card">
+                <h3>🔥 Deodhar Trophy</h3>
+                <p>List A Domestic Tournament</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TR DETAIL SECTION -->
+
+<section id="details">
+
+    <div class="bcci-container">
+
+        <h2>TR Detail 🏏</h2>
+
+        <p>
+            BCCI organizes many types of cricket formats and tournaments.
+        </p>
+
+        <div class="info-box">
+
+            <div class="card">
+                <h3>🏏 Test Cricket</h3>
+                <p>
+                    Test cricket is played for 5 days and tests player skills.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>⚡ T20 Cricket</h3>
+                <p>
+                    T20 cricket is a short and exciting format with 20 overs.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🏆 ODI Cricket</h3>
+                <p>
+                    ODI matches are played for 50 overs.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>👑 Women's Cricket</h3>
+                <p>
+                    BCCI supports women's cricket tournaments in India.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🌟 U-19 Cricket</h3>
+                <p>
+                    Under-19 tournaments help young players become stars.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🔥 Domestic Cricket</h3>
+                <p>
+                    Domestic tournaments help players represent Team India.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TROPHYS SECTION -->
+
+<section id="trophys">
+
+    <div class="bcci-container">
+
+        <h2>BCCI Trophys 🏆</h2>
+
+        <p>
+            Indian Cricket Team has won many ICC trophies and tournaments under BCCI.
+        </p>
+
+        <div class="info-box">
+
+            <div class="card">
+                <h3>🏆 ICC Cricket World Cup</h3>
+                <p>
+                    Team : India 🇮🇳<br>
+                    Year : 1983<br>
+                    Captain : Kapil Dev
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🏆 ICC Cricket World Cup</h3>
+                <p>
+                    Team : India 🇮🇳<br>
+                    Year : 2011<br>
+                    Captain : MS Dhoni
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🏆 ICC T20 World Cup</h3>
+                <p>
+                    Team : India 🇮🇳<br>
+                    Year : 2007<br>
+                    Captain : MS Dhoni
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🏆 ICC T20 World Cup</h3>
+                <p>
+                    Team : India 🇮🇳<br>
+                    Year : 2024<br>
+                    Captain : Rohit Sharma
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🏆 ICC Champions Trophy</h3>
+                <p>
+                    Team : India 🇮🇳<br>
+                    Year : 2002<br>
+                    Captain : Sourav Ganguly
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>🏆 ICC Champions Trophy</h3>
+                <p>
+                    Team : India 🇮🇳<br>
+                    Year : 2013<br>
+                    Captain : MS Dhoni
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 BCCI Official Website</p>
+</footer>
+
+<script>
+
+function showBCCI(){
+
+    document.getElementById("bcci").style.display = "block";
+    document.getElementById("tournaments").style.display = "none";
+    document.getElementById("details").style.display = "none";
+    document.getElementById("trophys").style.display = "none";
+
+}
+
+function showTournament(){
+
+    document.getElementById("bcci").style.display = "none";
+    document.getElementById("tournaments").style.display = "block";
+    document.getElementById("details").style.display = "none";
+    document.getElementById("trophys").style.display = "none";
+
+}
+
+function showDetails(){
+
+    document.getElementById("bcci").style.display = "none";
+    document.getElementById("tournaments").style.display = "none";
+    document.getElementById("details").style.display = "block";
+    document.getElementById("trophys").style.display = "none";
+
+}
+
+function showTrophys(){
+
+    document.getElementById("bcci").style.display = "none";
+    document.getElementById("tournaments").style.display = "none";
+    document.getElementById("details").style.display = "none";
+    document.getElementById("trophys").style.display = "block";
+
+}
+
+</script>
+
+</body>
+</html>
